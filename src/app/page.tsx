@@ -368,80 +368,76 @@ export default function HomePage() {
         className="py-[clamp(56px,8vw,92px)]"
       >
         <Container>
-          <div className="grid items-start gap-[clamp(24px,4vw,48px)] min-[821px]:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)]">
-            <div>
-              <div className="max-w-[680px]">
-                <span className={eyebrowClass}>{education.eyebrow}</span>
-                <h2
-                  id="formacion-title"
-                  className={clsx(sectionTitleClass, "mt-3.5")}
-                >
-                  {education.title}
-                </h2>
-              </div>
-            </div>
-
-            {educationEntries.length === 0 ? (
-              <div className="rounded-card border border-line bg-surface p-6 shadow-card">
-                <span className="inline-flex items-center gap-2 rounded-full bg-[#f59e0b]/[0.14] px-[11px] py-[5px] text-[0.74rem] font-bold uppercase tracking-[0.03em] text-[var(--tone-warning)]">
-                  <Clock aria-hidden="true" className="h-3.5 w-3.5" />
-                  {education.status}
-                </span>
-                <h3 className="mt-4 text-[1.2rem] font-semibold text-ink">
-                  {education.pendingTitle}
-                </h3>
-                <p className="mt-2.5 text-[0.93rem] leading-relaxed text-muted">
-                  {education.pendingBody}
-                </p>
-                <dl className="mt-5 grid gap-2.5 border-t border-line pt-[18px]">
-                  {education.meta.map((item) => (
-                    <div
-                      key={item.label}
-                      className="flex justify-between gap-4 text-[0.85rem]"
-                    >
-                      <dt className="font-semibold text-faint">{item.label}</dt>
-                      <dd className="text-right text-muted">{item.value}</dd>
-                    </div>
-                  ))}
-                </dl>
-              </div>
-            ) : (
-              <div className="flex flex-col gap-4">
-                {educationEntries.map((entry, index) => (
-                  <article
-                    key={`${entry.institution}-${entry.program}-${index}`}
-                    className="rounded-card border border-line bg-surface p-5 shadow-card"
-                  >
-                    <div className="flex flex-wrap items-center gap-2">
-                      <EducationStatusBadge status={entry.status} />
-                      {!entry.confirmed ? (
-                        <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--tone-warning)]">
-                          <span
-                            aria-hidden="true"
-                            className="h-1.5 w-1.5 rounded-full bg-[#f59e0b]"
-                          />
-                          Sin confirmar
-                        </span>
-                      ) : null}
-                    </div>
-                    <h3 className="mt-2.5 text-[1.05rem] font-semibold leading-snug text-ink">
-                      {entry.program}
-                    </h3>
-                    <p className="mt-1 text-sm text-muted">
-                      {entry.institution} · {entry.level}
-                    </p>
-                    {entry.startDate || entry.endDate ? (
-                      <p className="mt-2 text-xs text-muted">
-                        {[entry.startDate, entry.endDate ?? "actualidad"]
-                          .filter(Boolean)
-                          .join(" — ")}
-                      </p>
-                    ) : null}
-                  </article>
-                ))}
-              </div>
-            )}
+          <div className="max-w-[680px]">
+            <span className={eyebrowClass}>{education.eyebrow}</span>
+            <h2
+              id="formacion-title"
+              className={clsx(sectionTitleClass, "mt-3.5")}
+            >
+              {education.title}
+            </h2>
           </div>
+
+          {educationEntries.length === 0 ? (
+            <div className="mt-8 max-w-2xl rounded-card border border-line bg-surface p-6 shadow-card">
+              <span className="inline-flex items-center gap-2 rounded-full bg-[#f59e0b]/[0.14] px-[11px] py-[5px] text-[0.74rem] font-bold uppercase tracking-[0.03em] text-[var(--tone-warning)]">
+                <Clock aria-hidden="true" className="h-3.5 w-3.5" />
+                {education.status}
+              </span>
+              <h3 className="mt-4 text-[1.2rem] font-semibold text-ink">
+                {education.pendingTitle}
+              </h3>
+              <p className="mt-2.5 text-[0.93rem] leading-relaxed text-muted">
+                {education.pendingBody}
+              </p>
+              <dl className="mt-5 grid gap-2.5 border-t border-line pt-[18px]">
+                {education.meta.map((item) => (
+                  <div
+                    key={item.label}
+                    className="flex justify-between gap-4 text-[0.85rem]"
+                  >
+                    <dt className="font-semibold text-faint">{item.label}</dt>
+                    <dd className="text-right text-muted">{item.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          ) : (
+            <div className="mt-8 grid gap-4 sm:grid-cols-2">
+              {educationEntries.map((entry, index) => (
+                <article
+                  key={`${entry.institution}-${entry.program}-${index}`}
+                  className="rounded-card border border-line bg-surface p-5 shadow-card"
+                >
+                  <div className="flex flex-wrap items-center gap-2">
+                    <EducationStatusBadge status={entry.status} />
+                    {!entry.confirmed ? (
+                      <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--tone-warning)]">
+                        <span
+                          aria-hidden="true"
+                          className="h-1.5 w-1.5 rounded-full bg-[#f59e0b]"
+                        />
+                        Sin confirmar
+                      </span>
+                    ) : null}
+                  </div>
+                  <h3 className="mt-2.5 text-[1.05rem] font-semibold leading-snug text-ink">
+                    {entry.program}
+                  </h3>
+                  <p className="mt-1 text-sm text-muted">
+                    {entry.institution} · {entry.level}
+                  </p>
+                  {entry.startDate || entry.endDate ? (
+                    <p className="mt-2 text-xs text-muted">
+                      {[entry.startDate, entry.endDate ?? "actualidad"]
+                        .filter(Boolean)
+                        .join(" — ")}
+                    </p>
+                  ) : null}
+                </article>
+              ))}
+            </div>
+          )}
         </Container>
       </section>
 
