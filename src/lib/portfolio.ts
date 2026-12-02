@@ -114,9 +114,9 @@ export const PORTFOLIO_COPY = {
   },
   contact: {
     eyebrow: "Contacto",
-    title: "Hablemos cuando los canales estén listos.",
+    title: "Hablemos cuando quieras.",
     lead:
-      "Puedes explorar mi trabajo público en GitHub. LinkedIn y email siguen pendientes de configuración y verificación: no publico perfiles ni direcciones sin confirmarlos antes.",
+      "Puedes escribirme por LinkedIn o a mi correo, y explorar mi trabajo público en GitHub.",
     pendingValue: "Por confirmar",
   },
   footer: {

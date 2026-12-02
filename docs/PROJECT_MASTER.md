@@ -105,7 +105,7 @@ Rutas previstas de la primera versión:
 | `/proyectos/[slug]` | Detalle de proyecto en MDX | Implementado |
 | Blog (externo) | Enlace configurable vía `NEXT_PUBLIC_BLOG_URL` | Enlace externo |
 | `/formacion` | Formación académica y certificaciones confirmadas | Implementado; contenido pendiente |
-| `/contacto` | Enlaces profesionales desde variables de entorno | Implementado; LinkedIn/email pendientes |
+| `/contacto` | Enlaces profesionales desde variables de entorno | Implementado; GitHub, LinkedIn y email configurados |
 
 Reglas de rutas:
 
