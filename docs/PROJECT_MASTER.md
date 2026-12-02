@@ -6,9 +6,10 @@ proyecto. Si el código o el contenido lo contradicen, prevalece este documento
 hasta que se actualice de forma explícita.
 
 > **Estado:** sitio navegable; catálogo de 17 proyectos publicado y GitHub Pages
-> en línea. El sitio Next.js aún no está desplegado; perfil y formación siguen
-> **pendientes de confirmación**. Nada de lo aquí descrito debe presentarse como
-> terminado sin evidencia verificable.
+> en línea. El sitio Next.js aún no está desplegado; el perfil sigue **pendiente
+> de confirmación** y ya se publicaron formación (2 estudios en curso), LinkedIn
+> y email. Nada de lo aquí descrito debe presentarse como terminado sin evidencia
+> verificable.
 
 ---
 
@@ -104,7 +105,7 @@ Rutas previstas de la primera versión:
 | `/proyectos` | Listado de proyectos con filtros por área y estado | Implementado (17 proyectos) |
 | `/proyectos/[slug]` | Detalle de proyecto en MDX | Implementado |
 | Blog (externo) | Enlace configurable vía `NEXT_PUBLIC_BLOG_URL` | Enlace externo |
-| `/formacion` | Formación académica y certificaciones confirmadas | Implementado; contenido pendiente |
+| `/formacion` | Formación académica y certificaciones confirmadas | Implementado; 2 estudios en curso publicados |
 | `/contacto` | Enlaces profesionales desde variables de entorno | Implementado; GitHub, LinkedIn y email configurados |
 
 Reglas de rutas:
@@ -263,10 +264,10 @@ Si una variable opcional está vacía, el enlace correspondiente no se muestra.
 ## 13. Pendientes de confirmación
 
 - [ ] Biografía y enfoque definitivos.
-- [ ] Formación académica real (institución, programa, estado, fechas).
+- [x] Formación académica real (institución, programa, estado, fechas): 2 estudios en curso.
 - [ ] Certificaciones y su verificabilidad.
 - [x] Proyectos reales, su estado y enlaces públicos (17 proyectos; 8 portadas pendientes).
-- [ ] Enlaces profesionales y email de contacto.
+- [x] Enlaces profesionales y email de contacto (GitHub, LinkedIn, email).
 - [ ] URL del blog externo para `NEXT_PUBLIC_BLOG_URL`.
 - [ ] Dominio de producción para `NEXT_PUBLIC_SITE_URL`.
 

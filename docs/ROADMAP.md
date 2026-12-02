@@ -49,7 +49,7 @@ intención. No se marca una tarea como completada sin verificación.
 
 ## Fase 4 — Publicación
 
-- [x] Crear `docs/index.html`: portfolio de una página, autocontenido, publicable con GitHub Pages desde `/docs` (`docs/.nojekyll` incluido). Incluye catálogo de proyectos, portadas disponibles y estados reales; perfil y formación siguen pendientes; LinkedIn y email están configurados.
+- [x] Crear `docs/index.html`: portfolio de una página, autocontenido, publicable con GitHub Pages desde `/docs` (`docs/.nojekyll` incluido). Incluye catálogo de proyectos, portadas disponibles y estados reales; el perfil sigue pendiente, y formación, LinkedIn y email están configurados.
 - [x] Publicar la vista de una página en GitHub Pages: <https://jcam2327.github.io/portfolio-multidiciplinario/>.
 - [ ] Configurar proyecto en Vercel (sitio Next.js); decidir si GitHub Pages desde `/docs` será el canal definitivo o solo una vista previa.
 - [ ] Definir dominio y `NEXT_PUBLIC_SITE_URL` de producción.
@@ -66,8 +66,8 @@ Solo con necesidad funcional demostrable:
 
 ## Bloqueos conocidos
 
-- Falta confirmar biografía, formación, certificaciones y enlaces profesionales.
-- Quedan 11 proyectos sin portada propia; usan un placeholder hasta que exista una imagen verificable.
+- Falta confirmar biografía y certificaciones.
+- Quedan 8 proyectos sin portada propia; usan un placeholder hasta que exista una imagen verificable.
 - La demo de The Spotify Project Models devuelve 404; se retiró su enlace y quedó como MVP. Automatización de rendimiento en reacciones tiene demo pública en Vercel.
 - La paridad visual y la accesibilidad todavía requieren una prueba manual en navegador.
 - El sitio Next.js aún no está desplegado en Vercel; GitHub Pages (`docs/`) es el canal publicado.

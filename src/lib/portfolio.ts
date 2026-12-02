@@ -90,11 +90,11 @@ export const PORTFOLIO_COPY = {
   },
   education: {
     eyebrow: "Formación",
-    title: "Datos académicos pendientes de verificación.",
+    title: "Dos carreras en curso, con estado y fechas reales.",
     lead:
-      "Publicaré mi formación con institución, programa, nivel, estado y fechas reales. Si algo está incompleto o en curso, lo mostraré como tal: nunca como un título obtenido.",
+      "Estoy cursando Ingeniería Química en la UNMDP desde 2024 y la Tecnicatura en Ciencia de Datos e Inteligencia Artificial en el ISFT Nº 204 desde 2025.",
     body:
-      "Si necesitas información académica antes de que esta sección esté completa, puedes escribirme cuando el canal de contacto esté configurado.",
+      "Muestro cada estudio con su estado real: en curso y con sus fechas. Nunca los presento como títulos obtenidos mientras no lo estén.",
     status: "Pendiente de confirmación",
     pendingTitle: "Formación académica",
     pendingBody:
@@ -129,7 +129,7 @@ export const PORTFOLIO_COPY = {
 export const SITE_STATUS: StatusEntry[] = [
   { label: "Estructura y diseño", value: "Listo", tone: "success" },
   { label: "Perfil y biografía", value: "Por confirmar", tone: "warning" },
-  { label: "Formación académica", value: "Por confirmar", tone: "warning" },
+  { label: "Formación académica", value: "2 en curso", tone: "success" },
   { label: "Proyectos en catálogo", value: "17", tone: "success" },
   { label: "Blog externo", value: "Sin URL", tone: "neutral" },
 ];
@@ -138,7 +138,7 @@ export const METRICS: Metric[] = [
   { value: 7, label: "áreas de interés declaradas" },
   { value: 17, label: "proyectos en el catálogo" },
   { value: 9, label: "demos y sitios publicados" },
-  { value: 2, label: "datos clave pendientes: perfil y formación" },
+  { value: 1, label: "dato clave pendiente: perfil" },
 ];
 
 export const WORK_LINES: WorkLine[] = [

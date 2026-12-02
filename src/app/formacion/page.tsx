@@ -57,10 +57,10 @@ export default function EducationPage() {
             </dl>
           </Card>
         ) : (
-          <ul className="flex flex-col gap-4">
+          <ul className="grid gap-4 sm:grid-cols-2">
             {education.map((entry, index) => (
               <li key={`${entry.institution}-${entry.program}-${index}`}>
-                <Card className="p-6 transition-colors duration-200 hover:border-line-strong">
+                <Card className="h-full p-6 transition-colors duration-200 hover:border-line-strong">
                   <div className="flex items-start gap-4">
                     <span className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-accent-line bg-accent-soft text-accent sm:flex">
                       <GraduationCap aria-hidden="true" className="h-5 w-5" />
