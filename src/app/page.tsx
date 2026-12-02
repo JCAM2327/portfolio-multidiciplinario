@@ -378,14 +378,7 @@ export default function HomePage() {
                 >
                   {education.title}
                 </h2>
-                <p className={clsx(sectionLeadClass, "mt-3.5")}>
-                  {education.lead}
-                </p>
               </div>
-
-              <p className="mt-5 text-[1.02rem] leading-relaxed text-muted">
-                {education.body}
-              </p>
             </div>
 
             {educationEntries.length === 0 ? (

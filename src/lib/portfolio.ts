@@ -91,10 +91,6 @@ export const PORTFOLIO_COPY = {
   education: {
     eyebrow: "Formación",
     title: "Dos carreras en curso, con estado y fechas reales.",
-    lead:
-      "Estoy cursando Ingeniería Química en la UNMDP desde 2024 y la Tecnicatura en Ciencia de Datos e Inteligencia Artificial en el ISFT Nº 204 desde 2025.",
-    body:
-      "Muestro cada estudio con su estado real: en curso y con sus fechas. Nunca los presento como títulos obtenidos mientras no lo estén.",
     status: "Pendiente de confirmación",
     pendingTitle: "Formación académica",
     pendingBody:
