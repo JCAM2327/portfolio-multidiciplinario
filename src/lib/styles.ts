@@ -1,5 +1,15 @@
+import type { Tone } from "@/lib/portfolio";
+
 const focusRing =
   "focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-2 focus-visible:ring-offset-2 focus-visible:ring-offset-canvas";
+
+export const statusToneClass: Record<Tone, string> = {
+  neutral: "text-[#94a3b8]",
+  warning: "text-warning",
+  success: "text-success",
+  info: "text-accent-2",
+  accent: "text-accent",
+};
 
 export const buttonBase = `inline-flex items-center justify-center gap-2 rounded-control px-5 py-3 text-sm font-bold transition-all duration-150 ${focusRing} disabled:pointer-events-none disabled:opacity-50`;
 

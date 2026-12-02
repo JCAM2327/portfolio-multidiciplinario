@@ -20,7 +20,6 @@ import {
   AREA_CHIPS,
   METRICS,
   PORTFOLIO_COPY,
-  SITE_STATUS,
   SKILL_GROUPS,
   WORK_LINES,
   type SkillIcon,
@@ -49,14 +48,6 @@ const skillIcons: Record<SkillIcon, LucideIcon> = {
   chart: BarChart3,
   flask: FlaskConical,
   tools: Wrench,
-};
-
-const statusToneClass: Record<Tone, string> = {
-  neutral: "text-[#94a3b8]",
-  warning: "text-warning",
-  success: "text-success",
-  info: "text-accent-2",
-  accent: "text-accent",
 };
 
 const workToneClass: Record<Tone, string> = {
@@ -164,20 +155,22 @@ export default function HomePage() {
             </div>
 
             <aside
-              aria-label="Estado actual del sitio"
+              aria-label="Resumen del perfil"
               className="relative max-w-[520px] rounded-[20px] border border-deep-line bg-white/[0.035] p-[22px] shadow-[0_24px_60px_-28px_rgba(0,0,0,0.8)] backdrop-blur-[6px]"
             >
               <div className="flex items-center justify-between gap-3 border-b border-deep-line pb-3.5">
                 <h2 className="text-[0.82rem] font-bold uppercase tracking-[0.1em] text-deep-muted">
-                  {hero.statusTitle}
+                  En resumen
                 </h2>
-                <span className="rounded-full border border-deep-line px-[9px] py-[3px] font-mono text-[0.72rem] text-deep-muted">
-                  {hero.statusVersion}
-                </span>
               </div>
 
               <ul className="mt-1.5">
-                {SITE_STATUS.map((entry) => (
+                {[
+                  { label: "Proyectos en el catálogo", value: "17" },
+                  { label: "Carreras en curso", value: "2" },
+                  { label: "Áreas de interés", value: "7" },
+                  { label: "Stack principal", value: "Python · TS · React" },
+                ].map((entry) => (
                   <li
                     key={entry.label}
                     className="flex items-start justify-between gap-3.5 border-b border-dashed border-white/[0.09] py-3 text-[0.9rem] last:border-b-0"
@@ -185,12 +178,7 @@ export default function HomePage() {
                     <span className="font-semibold text-[#dbe3ec]">
                       {entry.label}
                     </span>
-                    <span
-                      className={clsx(
-                        "inline-flex flex-none items-center gap-[7px] whitespace-nowrap text-[0.74rem] font-bold tracking-[0.03em] before:h-[7px] before:w-[7px] before:rounded-full before:bg-current before:content-['']",
-                        statusToneClass[entry.tone],
-                      )}
-                    >
+                    <span className="whitespace-nowrap text-[0.74rem] font-bold tracking-[0.03em] text-[#5eead4]">
                       {entry.value}
                     </span>
                   </li>
@@ -198,7 +186,13 @@ export default function HomePage() {
               </ul>
 
               <p className="mt-3.5 text-[0.78rem] leading-normal text-deep-muted">
-                {hero.statusNote}
+                Proyectos con estado real y enlaces verificados.{" "}
+                <Link
+                  href="/proyectos"
+                  className="font-semibold text-[#5eead4] underline underline-offset-2"
+                >
+                  Ver el catálogo →
+                </Link>
               </p>
             </aside>
           </div>

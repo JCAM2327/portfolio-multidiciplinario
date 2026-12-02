@@ -1,12 +1,22 @@
 import type { Metadata } from "next";
+import { clsx } from "clsx";
 import { AreaCard } from "@/components/ui/AreaCard";
 import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { PendingNotice } from "@/components/ui/PendingNotice";
 import { getProfile } from "@/lib/content";
-import { AREA_CHIPS, PORTFOLIO_COPY } from "@/lib/portfolio";
+import {
+  AREA_CHIPS,
+  PORTFOLIO_COPY,
+  SITE_STATUS,
+} from "@/lib/portfolio";
 import { siteConfig } from "@/lib/site";
-import { chipClass, eyebrowClass, sectionTitleClass } from "@/lib/styles";
+import {
+  chipClass,
+  eyebrowClass,
+  sectionTitleClass,
+  statusToneClass,
+} from "@/lib/styles";
 
 export const metadata: Metadata = {
   title: "Sobre mí",
@@ -24,7 +34,7 @@ export default function AboutPage() {
   const pending =
     !profile || isPending(profile.headline) || isPending(profile.summary);
   const areas = profile?.areas ?? [];
-  const { about } = PORTFOLIO_COPY;
+  const { about, siteStatus } = PORTFOLIO_COPY;
 
   return (
     <Container>
@@ -132,6 +142,40 @@ export default function AboutPage() {
           </blockquote>
           <p className="mt-5 border-t border-line pt-4 text-sm leading-relaxed text-muted">
             {about.principleNote}
+          </p>
+        </section>
+
+        <section className="max-w-2xl rounded-card border border-line bg-surface p-6 shadow-card">
+          <div className="flex items-center justify-between gap-3 border-b border-line pb-3.5">
+            <h2 className="text-[0.95rem] font-bold uppercase tracking-[0.08em] text-ink">
+              {siteStatus.title}
+            </h2>
+            <span className="rounded-full border border-line bg-surface-muted px-2.5 py-1 font-mono text-[0.72rem] text-muted">
+              {siteStatus.version}
+            </span>
+          </div>
+
+          <dl className="mt-2 flex flex-col text-sm">
+            {SITE_STATUS.map((entry) => (
+              <div
+                key={entry.label}
+                className="flex items-center justify-between gap-4 border-b border-dashed border-line py-3 last:border-b-0"
+              >
+                <dt className="font-semibold text-ink">{entry.label}</dt>
+                <dd
+                  className={clsx(
+                    "flex flex-none items-center gap-2 whitespace-nowrap text-[0.74rem] font-bold tracking-[0.03em] before:h-[7px] before:w-[7px] before:rounded-full before:bg-current before:content-['']",
+                    statusToneClass[entry.tone],
+                  )}
+                >
+                  {entry.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+
+          <p className="mt-3.5 text-[0.84rem] leading-relaxed text-muted">
+            {siteStatus.note}
           </p>
         </section>
       </div>

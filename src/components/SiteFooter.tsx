@@ -13,8 +13,6 @@ export function SiteFooter() {
           © {year} {siteConfig.name}. {PORTFOLIO_COPY.footer.note}
         </p>
         <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
-          <span>{PORTFOLIO_COPY.footer.pending}</span>
-          <span aria-hidden="true">·</span>
           <Link
             href="/proyectos"
             className="font-semibold text-muted underline decoration-line-strong underline-offset-4 transition-colors hover:text-ink"

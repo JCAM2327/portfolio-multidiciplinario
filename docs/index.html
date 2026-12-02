@@ -465,31 +465,82 @@
     .status-list li:last-child { border-bottom: 0; }
     .status-list .label { color: #dbe3ec; font-weight: 600; }
 
-    /* Estados en panel oscuro (hero): colores brillantes OK */
-    .hero-card .status {
+    .hero-card .hero-stat {
+      flex: none;
+      white-space: nowrap;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: #5eead4;
+    }
+    .hero-card-note a {
+      color: #5eead4;
+      font-weight: 600;
+      text-underline-offset: 2px;
+    }
+
+    /* Estado del sitio (sobre-mi): lista con puntos de tono, tema claro/oscuro */
+    .site-status .status-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .site-status .status-head h2 {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+    .site-status .status-head .version {
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-size: 0.72rem;
+      color: var(--text-faint);
+    }
+    .site-status .status-list { margin-top: 6px; }
+    .site-status .status-list li {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.9rem;
+    }
+    .site-status .status-list li:last-child { border-bottom: 0; }
+    .site-status .status-list .label { color: var(--text); font-weight: 600; }
+    .site-status .status {
       display: inline-flex;
       align-items: center;
       gap: 7px;
       flex: none;
-      padding: 0;
-      border: 0;
-      border-radius: 0;
-      background: transparent;
       font-size: 0.74rem;
       font-weight: 700;
       letter-spacing: 0.03em;
       white-space: nowrap;
     }
-    .hero-card .status::before {
+    .site-status .status::before {
       content: "";
       width: 7px;
       height: 7px;
       border-radius: 50%;
       background: currentColor;
+      flex: none;
     }
-    .hero-card .status-done { color: #34d399; }
-    .hero-card .status-pending { color: #fbbf24; }
-    .hero-card .status-empty { color: #94a3b8; }
+    .site-status .status-done { color: var(--tone-success); }
+    .site-status .status-pending { color: var(--tone-warning); }
+    .site-status .status-empty { color: var(--text-faint); }
+    .site-status .status-note {
+      margin-top: 14px;
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text-faint);
+    }
 
     /* Estados en tarjetas de proyecto: pills con tono accesible (paridad con Next.js) */
     .project-card .status {
@@ -1146,7 +1197,7 @@
         <span class="brand-mark" aria-hidden="true">JA</span>
         <span>
           José Alayo
-          <small>Portfolio en construcción</small>
+          <small>Portfolio multidisciplinario</small>
         </span>
       </a>
 
@@ -1185,7 +1236,7 @@
         <div>
           <span class="hero-badge">
             <span class="pulse" aria-hidden="true"></span>
-            Sitio en construcción · contenido pendiente de confirmación
+            Ingeniería química · datos · web — abierto a oportunidades
           </span>
 
           <h1 id="hero-title">Hola, soy José.<br /><span>Construyo puentes entre disciplinas.</span></h1>
@@ -1214,37 +1265,31 @@
           </div>
         </div>
 
-        <aside class="hero-card reveal" aria-label="Estado actual del sitio">
+        <aside class="hero-card reveal" aria-label="Resumen del perfil">
           <div class="hero-card-head">
-            <h2>Estado del sitio</h2>
-            <span class="version mono">v0.2</span>
+            <h2>En resumen</h2>
           </div>
           <ul class="status-list">
             <li>
-              <span class="label">Estructura y diseño</span>
-              <span class="status status-done">Listo</span>
+              <span class="label">Proyectos en el catálogo</span>
+              <span class="hero-stat">17</span>
             </li>
             <li>
-              <span class="label">Perfil y biografía</span>
-              <span class="status status-pending">Por confirmar</span>
+              <span class="label">Carreras en curso</span>
+              <span class="hero-stat">2</span>
             </li>
             <li>
-              <span class="label">Formación académica</span>
-              <span class="status status-done">2 en curso</span>
+              <span class="label">Áreas de interés</span>
+              <span class="hero-stat">7</span>
             </li>
             <li>
-              <span class="label">Proyectos en catálogo</span>
-              <span class="status status-done">17</span>
-            </li>
-            <li>
-              <span class="label">Blog externo</span>
-              <span class="status status-empty">Sin URL</span>
+              <span class="label">Stack principal</span>
+              <span class="hero-stat">Python · TS · React</span>
             </li>
           </ul>
           <p class="hero-card-note">
-            No doy por terminado nada sin evidencia verificable. Mis proyectos ya están en el
-            catálogo con su estado real; las portadas que faltan las iré agregando a medida
-            que tenga imágenes que pueda mostrar.
+            Proyectos con estado real y enlaces verificados.
+            <a href="#proyectos">Ver el catálogo →</a>
           </p>
         </aside>
       </div>
@@ -1272,11 +1317,12 @@
     </section>
 
     <section class="section" id="sobre-mi" aria-labelledby="sobre-mi-title">
-      <div class="container grid-2">
+      <div class="container">
+        <div class="grid-2">
         <div class="reveal">
           <div class="section-head" style="margin-bottom: 0;">
             <span class="eyebrow">Sobre mí</span>
-            <h2 id="sobre-mi-title">Una trayectoria en construcción, contada sin atajos.</h2>
+            <h2 id="sobre-mi-title">Una trayectoria interdisciplinaria, contada sin atajos.</h2>
           </div>
 
           <div class="prose" style="margin-top: 22px;">
@@ -1324,6 +1370,41 @@
           <p style="margin-top: 16px; color: var(--text-faint); font-size: 0.84rem;">
             Mi regla: nada de datos inventados. Cada afirmación debe poder
             verificarse o quedar marcada como pendiente.
+          </p>
+        </div>
+        </div>
+
+        <div class="card card-pad reveal site-status" style="margin-top: 26px;">
+          <div class="status-head">
+            <h2>Estado del sitio</h2>
+            <span class="version mono">v0.2</span>
+          </div>
+          <ul class="status-list">
+            <li>
+              <span class="label">Estructura y diseño</span>
+              <span class="status status-done">Listo</span>
+            </li>
+            <li>
+              <span class="label">Perfil y biografía</span>
+              <span class="status status-pending">Por confirmar</span>
+            </li>
+            <li>
+              <span class="label">Formación académica</span>
+              <span class="status status-done">2 en curso</span>
+            </li>
+            <li>
+              <span class="label">Proyectos en catálogo</span>
+              <span class="status status-done">17</span>
+            </li>
+            <li>
+              <span class="label">Blog externo</span>
+              <span class="status status-empty">Sin URL</span>
+            </li>
+          </ul>
+          <p class="status-note">
+            No doy por terminado nada sin evidencia verificable. Mis proyectos ya están en el
+            catálogo con su estado real; las portadas que faltan las iré agregando a medida
+            que tenga imágenes que pueda mostrar.
           </p>
         </div>
       </div>
@@ -1922,9 +2003,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year">2026</span> José Carlos Alayo Mondragón. Sitio en construcción.</p>
+      <p>© <span id="year">2026</span> José Carlos Alayo Mondragón. Hecho con Next.js, TypeScript y Tailwind CSS.</p>
       <p>
-        Contenido pendiente de confirmación ·
         <a href="#inicio">Volver arriba</a>
       </p>
     </div>

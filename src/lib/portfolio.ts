@@ -33,9 +33,9 @@ export interface SkillGroup {
 
 export const PORTFOLIO_COPY = {
   brandShortName: "José Alayo",
-  brandSubtitle: "Portfolio en construcción",
+  brandSubtitle: "Portfolio multidisciplinario",
   hero: {
-    badge: "Sitio en construcción · contenido pendiente de confirmación",
+    badge: "Ingeniería química · datos · web — abierto a oportunidades",
     titleLead: "Hola, soy José.",
     titleAccent: "Construyo puentes entre disciplinas.",
     rolePrefix: "Explorando",
@@ -52,14 +52,16 @@ export const PORTFOLIO_COPY = {
       ". Este es mi espacio para conectar lo que estudio y construyo —desarrollo web, datos e inteligencia artificial, ciencias, ingeniería e industria, y educación con tecnología— con la misma honestidad con la que trabajo: sin adornos que no pueda respaldar.",
     primaryCta: { label: "Ver proyectos", href: "/proyectos" },
     secondaryCta: { label: "Contacto", href: "/#contacto" },
-    statusTitle: "Estado del sitio",
-    statusVersion: "v0.2",
-    statusNote:
+  },
+  siteStatus: {
+    title: "Estado del sitio",
+    version: "v0.2",
+    note:
       "No doy por terminado nada sin evidencia verificable. Mis proyectos ya están en el catálogo con su estado real; las portadas que faltan las iré agregando a medida que tenga imágenes que pueda mostrar.",
   },
   about: {
     eyebrow: "Sobre mí",
-    title: "Una trayectoria en construcción, contada sin atajos.",
+    title: "Una trayectoria interdisciplinaria, contada sin atajos.",
     paragraphs: [
       "Quiero unir en un solo lugar la formación académica, la práctica técnica y el aprendizaje continuo: un portfolio que explique qué sé hacer, cómo pienso y qué estoy construyendo.",
       "La biografía y los detalles de mi trayectoria están pendientes de confirmación. Prefiero no publicar logros, títulos ni experiencia hasta poder respaldarlos con información verificada.",
@@ -116,8 +118,7 @@ export const PORTFOLIO_COPY = {
     pendingValue: "Por confirmar",
   },
   footer: {
-    note: "Sitio en construcción.",
-    pending: "Contenido pendiente de confirmación",
+    note: "Hecho con Next.js, TypeScript y Tailwind CSS.",
     backToTop: "Volver arriba",
   },
 } as const;
