@@ -8,6 +8,9 @@ import {
   Clock,
   Code2,
   FlaskConical,
+  Github,
+  Linkedin,
+  Mail,
   Wrench,
   type LucideIcon,
 } from "lucide-react";
@@ -70,6 +73,7 @@ export default function HomePage() {
       pendingMeta: "Perfil público (por confirmar)",
       href: siteConfig.links.github,
       external: true,
+      icon: Github,
     },
     {
       label: "LinkedIn",
@@ -77,6 +81,7 @@ export default function HomePage() {
       pendingMeta: "Perfil pendiente de configurar",
       href: siteConfig.links.linkedin,
       external: true,
+      icon: Linkedin,
     },
     {
       label: "Email",
@@ -86,6 +91,7 @@ export default function HomePage() {
         ? `mailto:${siteConfig.links.email}`
         : undefined,
       external: false,
+      icon: Mail,
     },
   ];
 
@@ -509,16 +515,23 @@ export default function HomePage() {
 
             <div className="relative grid gap-2.5">
               {contactEntries.map((entry) => {
+                const Icon = entry.icon;
+
                 if (!entry.href) {
                   return (
                     <div
                       key={entry.label}
                       className="flex items-center justify-between gap-3 rounded-xl border border-dashed border-deep-line bg-white/[0.04] px-4 py-[13px] text-[0.9rem] font-semibold text-deep-muted"
                     >
-                      <span>
-                        {entry.label}
-                        <span className="mt-0.5 block text-[0.72rem] font-medium text-deep-muted">
-                          {entry.pendingMeta}
+                      <span className="flex items-center gap-3">
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-deep-line bg-white/[0.05] text-deep-muted">
+                          <Icon aria-hidden="true" className="h-4 w-4" />
+                        </span>
+                        <span>
+                          {entry.label}
+                          <span className="mt-0.5 block text-[0.72rem] font-medium text-deep-muted">
+                            {entry.pendingMeta}
+                          </span>
                         </span>
                       </span>
                       <span className="flex-none rounded-full border border-deep-line px-[9px] py-[3px] text-[0.68rem] font-bold uppercase tracking-[0.04em]">
@@ -537,10 +550,15 @@ export default function HomePage() {
                       : {})}
                     className="flex items-center justify-between gap-3 rounded-xl border border-deep-line bg-white/[0.04] px-4 py-[13px] text-[0.9rem] font-semibold text-deep-ink transition-colors hover:border-white/30 hover:bg-white/[0.1]"
                   >
-                    <span>
-                      {entry.label}
-                      <span className="mt-0.5 block text-[0.72rem] font-medium text-deep-muted">
-                        {entry.meta}
+                    <span className="flex items-center gap-3">
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-deep-line bg-white/[0.06] text-[#5eead4]">
+                        <Icon aria-hidden="true" className="h-4 w-4" />
+                      </span>
+                      <span>
+                        {entry.label}
+                        <span className="mt-0.5 block text-[0.72rem] font-medium text-deep-muted">
+                          {entry.meta}
+                        </span>
                       </span>
                     </span>
                     <ArrowUpRight
