@@ -134,7 +134,7 @@ export const SITE_STATUS: StatusEntry[] = [
 export const METRICS: Metric[] = [
   { value: 7, label: "áreas de interés declaradas" },
   { value: 17, label: "proyectos en el catálogo" },
-  { value: 9, label: "demos y sitios publicados" },
+  { value: 11, label: "demos y sitios publicados" },
   { value: 1, label: "dato clave pendiente: perfil" },
 ];
 
