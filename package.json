@@ -1,6 +1,7 @@
 {
   "name": "portfolio-multidisciplinario",
   "version": "0.1.0",
+  "description": "Portfolio personal multidisciplinario de José Carlos Alayo Mondragón: desarrollo web, datos, IA, ciencias, ingeniería y educación con tecnología. Catálogo de proyectos públicos con su estado real.",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -8,12 +9,34 @@
     "start": "next start",
     "typecheck": "tsc --noEmit"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JCAM2327/portfolio-multidiciplinario.git"
+  },
+  "homepage": "https://jcam2327.github.io/portfolio-multidiciplinario/",
+  "keywords": [
+    "portfolio",
+    "next.js",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "ciencia-de-datos",
+    "ingenieria",
+    "educacion"
+  ],
+  "author": {
+    "name": "José Carlos Alayo Mondragón"
+  },
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/JCAM2327/portfolio-multidiciplinario/issues"
+  },
   "dependencies": {
     "clsx": "^2.1.1",
     "gray-matter": "^4.0.3",
     "lucide-react": "^0.468.0",
     "next": "^15.1.6",
-    "next-mdx-remote": "^5.0.0",
+    "next-mdx-remote": "^6.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },

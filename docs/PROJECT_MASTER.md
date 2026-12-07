@@ -101,8 +101,8 @@ Rutas previstas de la primera versión:
 | Ruta | Descripción | Estado |
 |---|---|---|
 | `/` | Inicio: presentación, áreas, proyectos destacados (subconjunto con `featured: true`) y enlace al blog | Implementado; perfil pendiente |
-| `/sobre-mi` | Perfil, enfoque y trayectoria resumida | Implementado; contenido pendiente |
-| `/proyectos` | Listado de proyectos con filtros por área y estado | Implementado (17 proyectos) |
+| `/sobre-mi` | Perfil, enfoque y trayectoria resumida | Implementado; perfil publicado |
+| `/proyectos` | Listado de proyectos con filtros por área y estado | Implementado (15 proyectos) |
 | `/proyectos/[slug]` | Detalle de proyecto en MDX | Implementado |
 | Blog (externo) | Enlace configurable vía `NEXT_PUBLIC_BLOG_URL` | Enlace externo |
 | `/formacion` | Formación académica y certificaciones confirmadas | Implementado; 2 estudios en curso publicados |
@@ -266,7 +266,7 @@ Si una variable opcional está vacía, el enlace correspondiente no se muestra.
 - [ ] Biografía y enfoque definitivos.
 - [x] Formación académica real (institución, programa, estado, fechas): 2 estudios en curso.
 - [ ] Certificaciones y su verificabilidad.
-- [x] Proyectos reales, su estado y enlaces públicos (17 proyectos; 8 portadas pendientes).
+- [x] Proyectos reales, su estado y enlaces públicos (15 proyectos; 6 portadas pendientes).
 - [x] Enlaces profesionales y email de contacto (GitHub, LinkedIn, email).
 - [ ] URL del blog externo para `NEXT_PUBLIC_BLOG_URL`.
 - [ ] Dominio de producción para `NEXT_PUBLIC_SITE_URL`.

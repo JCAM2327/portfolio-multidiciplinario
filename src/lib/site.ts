@@ -17,7 +17,7 @@ export const siteConfig = {
   links: {
     github: process.env.NEXT_PUBLIC_GITHUB_URL || undefined,
     linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL || undefined,
-    email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || undefined,
+    contactForm: process.env.NEXT_PUBLIC_CONTACT_FORM_URL || undefined,
     blog: process.env.NEXT_PUBLIC_BLOG_URL || undefined,
   },
 } as const;

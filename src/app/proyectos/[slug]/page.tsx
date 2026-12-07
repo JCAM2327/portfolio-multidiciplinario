@@ -152,7 +152,7 @@ export default async function ProjectDetailPage({
         <div className="mt-10 max-w-3xl">
           {project.content.trim() ? (
             <div className="mdx-content">
-              <MDXRemote source={project.content} />
+              <MDXRemote mdxSource={project.content} />
             </div>
           ) : (
             <PendingNotice>Contenido pendiente de redacción.</PendingNotice>

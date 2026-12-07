@@ -64,11 +64,11 @@ export const PORTFOLIO_COPY = {
     title: "Una trayectoria interdisciplinaria, contada sin atajos.",
     paragraphs: [
       "Quiero unir en un solo lugar la formación académica, la práctica técnica y el aprendizaje continuo: un portfolio que explique qué sé hacer, cómo pienso y qué estoy construyendo.",
-      "La biografía y los detalles de mi trayectoria están pendientes de confirmación. Prefiero no publicar logros, títulos ni experiencia hasta poder respaldarlos con información verificada.",
+      "La biografía y los detalles de mi trayectoria están publicados con información verificada. Prefiero no exagerar logros ni presentar como terminado lo que todavía está en proceso.",
     ],
-    noteTitle: "Contenido pendiente de confirmación.",
+    noteTitle: "Perfil publicado.",
     noteBody:
-      "Voy a completar esta sección con información verificada y con el nivel de detalle que yo decida hacer público, sin apurar datos que aún no puedo respaldar.",
+      "Los datos de esta sección se revisaron y se publicaron con el nivel de detalle que decidí hacer público. Cada proyecto declara su estado real.",
     principleEyebrow: "Principio de trabajo",
     principle:
       "“Conectar conocimientos para resolver problemas reales, sin exagerar lo que todavía está en proceso.”",
@@ -125,17 +125,17 @@ export const PORTFOLIO_COPY = {
 
 export const SITE_STATUS: StatusEntry[] = [
   { label: "Estructura y diseño", value: "Listo", tone: "success" },
-  { label: "Perfil y biografía", value: "Por confirmar", tone: "warning" },
+  { label: "Perfil y biografía", value: "Listo", tone: "success" },
   { label: "Formación académica", value: "2 en curso", tone: "success" },
-  { label: "Proyectos en catálogo", value: "17", tone: "success" },
+  { label: "Proyectos en catálogo", value: "15", tone: "success" },
   { label: "Blog externo", value: "Sin URL", tone: "neutral" },
 ];
 
 export const METRICS: Metric[] = [
   { value: 7, label: "áreas de interés declaradas" },
-  { value: 17, label: "proyectos en el catálogo" },
+  { value: 15, label: "proyectos en el catálogo" },
   { value: 11, label: "demos y sitios publicados" },
-  { value: 1, label: "dato clave pendiente: perfil" },
+  { value: 0, label: "datos pendiente de confirmación" },
 ];
 
 export const WORK_LINES: WorkLine[] = [
