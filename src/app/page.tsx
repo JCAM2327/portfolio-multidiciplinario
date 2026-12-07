@@ -10,7 +10,6 @@ import {
   FlaskConical,
   Github,
   Linkedin,
-  Mail,
   Wrench,
   type LucideIcon,
 } from "lucide-react";
@@ -82,16 +81,6 @@ export default function HomePage() {
       href: siteConfig.links.linkedin,
       external: true,
       icon: Linkedin,
-    },
-    {
-      label: "Email",
-      meta: "Contacto directo",
-      pendingMeta: "Dirección pendiente de configurar",
-      href: siteConfig.links.email
-        ? `mailto:${siteConfig.links.email}`
-        : undefined,
-      external: false,
-      icon: Mail,
     },
   ];
 
